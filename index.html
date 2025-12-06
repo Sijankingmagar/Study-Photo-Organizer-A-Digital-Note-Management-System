@@ -1,0 +1,42 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Study Photo Organizer</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div class="container">
+        <div class="header">
+            <h1 id="headerTitle">Study Photo Organizer</h1>
+            <button class="back-btn" id="backBtn" style="display: none;">← Back</button>
+        </div>
+        <div class="content" id="content"></div>
+    </div>
+
+    <!-- Modal for Adding Subjects/Chapters -->
+    <div class="modal" id="modal">
+        <div class="modal-content">
+            <h2 id="modalTitle">Add Subject</h2>
+            <input type="text" id="modalInput" placeholder="Enter name...">
+            <div class="modal-buttons">
+                <button class="btn-secondary" onclick="closeModal()">Cancel</button>
+                <button class="btn-primary" onclick="saveItem()">Save</button>
+            </div>
+        </div>
+    </div>
+
+    <!-- Fullscreen Photo Viewer -->
+    <div class="fullscreen-modal" id="fullscreenModal">
+        <button class="close-fullscreen" onclick="closeFullscreen()">×</button>
+        <img id="fullscreenImage" src="" alt="Full size photo">
+    </div>
+
+    <!-- Hidden File Inputs -->
+    <input type="file" id="blockFileInput" accept="image/*" multiple>
+    <input type="file" id="blockCameraInput" accept="image/*" capture="environment" multiple>
+
+    <script src="app.js"></script>
+</body>
+</html>
